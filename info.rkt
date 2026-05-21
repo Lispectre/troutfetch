@@ -1,3 +1,3 @@
 #lang info
-(define name "Trout")
+(define name "troutfetch")
 (define version "0.0.1")
